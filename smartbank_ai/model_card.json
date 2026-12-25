@@ -1,0 +1,61 @@
+{
+  "project": "SmartBank AI",
+  "dataset": "PolyAI/BANKING77",
+  "official_train_size": 10003,
+  "official_test_size": 3080,
+  "number_of_intents": 77,
+  "selected_model": "Sentence-BERT + Logistic Regression",
+  "selection_metric": "Validation Macro-F1",
+  "validation_results": [
+    {
+      "Model": "Sentence-BERT + Logistic Regression",
+      "Accuracy": 0.9271,
+      "Macro-F1": 0.9263,
+      "Weighted-F1": 0.9262,
+      "Seconds": 1.7021
+    },
+    {
+      "Model": "TF-IDF + Calibrated LinearSVC",
+      "Accuracy": 0.8981,
+      "Macro-F1": 0.8998,
+      "Weighted-F1": 0.899,
+      "Seconds": 3.1592
+    },
+    {
+      "Model": "TF-IDF + Logistic Regression",
+      "Accuracy": 0.8941,
+      "Macro-F1": 0.8932,
+      "Weighted-F1": 0.8956,
+      "Seconds": 6.3391
+    },
+    {
+      "Model": "TF-IDF + ComplementNB",
+      "Accuracy": 0.7932,
+      "Macro-F1": 0.7882,
+      "Weighted-F1": 0.7905,
+      "Seconds": 0.4354
+    }
+  ],
+  "official_test_metrics": {
+    "Accuracy": 0.9321,
+    "Macro Precision": 0.9344,
+    "Macro Recall": 0.9321,
+    "Macro-F1": 0.9318,
+    "Weighted-F1": 0.9318
+  },
+  "default_review_threshold": 0.45,
+  "random_seed": 42,
+  "versions": {
+    "scikit-learn": "1.8.0",
+    "sentence-transformers": "6.3.0",
+    "python": "3.11.9"
+  },
+  "created": "2026-12-25",
+  "limitations": [
+    "English banking queries only",
+    "Fixed set of 77 intents; out-of-scope queries are not detected",
+    "Confidence is not a guarantee of correctness",
+    "Similar examples are not authoritative banking advice",
+    "Educational demonstration, not connected to a bank"
+  ]
+}

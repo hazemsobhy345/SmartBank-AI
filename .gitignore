@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets and local environment
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Optional: uncomment if model/data artifacts are too large for normal Git
+# models/
+# *.joblib
+# *.npy
+# *.csv
